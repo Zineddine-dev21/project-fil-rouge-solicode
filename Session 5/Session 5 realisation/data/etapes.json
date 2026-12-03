@@ -1,0 +1,37 @@
+[
+    {
+        "numero": 1,
+        "titre": "Création",
+        "description": "L'annonceur crée sa campagne : marque, visuel, durée, zone et budget."
+    },
+    {
+        "numero": 2,
+        "titre": "Diffusion",
+        "description": "La plateforme propose la campagne aux propriétaires de véhicules."
+    },
+    {
+        "numero": 3,
+        "titre": "Candidature",
+        "description": "Les propriétaires intéressés proposent leur véhicule."
+    },
+    {
+        "numero": 4,
+        "titre": "Sélection",
+        "description": "L'annonceur choisit les véhicules qui lui conviennent."
+    },
+    {
+        "numero": 5,
+        "titre": "Campagne",
+        "description": "La campagne est validée puis réalisée sur la route."
+    },
+    {
+        "numero": 6,
+        "titre": "Rémunération",
+        "description": "Le propriétaire reçoit son paiement."
+    },
+    {
+        "numero": 7,
+        "titre": "Commission",
+        "description": "La plateforme perçoit une commission sur la campagne."
+    }
+]

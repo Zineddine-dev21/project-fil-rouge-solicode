@@ -1,0 +1,30 @@
+[
+    {
+        "id": "annonceurs",
+        "class": "profil-annonceur",
+        "titre": "Annonceurs",
+        "description": "Touchez un public local là où il circule, sans monter une campagne d'affichage complexe.",
+        "avantages": [
+            "Créez une campagne avec votre marque, votre publicité, la durée, la zone et le budget",
+            "Parcourez les véhicules disponibles",
+            "Envoyez vos demandes aux propriétaires",
+            "Suivez l'état de vos campagnes et consultez leurs résultats"
+        ],
+        "bouton": "Lancer une campagne",
+        "bouton_class": "btn btn-jaune"
+    },
+    {
+        "id": "proprietaires",
+        "class": "profil-proprietaire",
+        "titre": "Propriétaires de véhicules",
+        "description": "Vous roulez déjà tous les jours. Transformez vos trajets en revenu supplémentaire.",
+        "avantages": [
+            "Ajoutez votre véhicule et ses informations",
+            "Consultez les campagnes disponibles et postulez",
+            "Acceptez ou refusez une campagne",
+            "Suivez vos campagnes et consultez vos revenus"
+        ],
+        "bouton": "Inscrire mon véhicule",
+        "bouton_class": "btn btn-sombre"
+    }
+]
