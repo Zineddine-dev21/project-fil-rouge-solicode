@@ -110,7 +110,7 @@ $profils = getData("profils");
 
 
     <section class="confiance">
-      <h2>Une plateforme supervisée</h2>
+      <h2>Une Plateforme supervisée</h2>
       <p>Une équipe d'administration vérifie les comptes, les véhicules, les annonces et les campagnes. Elle traite
         aussi les demandes entre annonceurs et propriétaires.</p>
     </section>
